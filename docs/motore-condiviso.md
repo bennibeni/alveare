@@ -1,5 +1,10 @@
 # Motore condiviso e versionato
 
+Aggiornamento del 1 gennaio 2027: installata **1.3.0-beta.2**, con la gestione pigra
+dell'occupazione della griglia. Regole, strategia e punteggi equivalenti alla beta.1;
+pacchetto conservato in `vendor/alveare-motore-1.3.0-beta.2.tgz` e dipendenza fissata nel lockfile.
+Verificati 132 test con `npm test -- --maxWorkers=2` e build di produzione con `npm run build`.
+
 La fonte del motore è `../alveare-motore/src/`. L’app usa il pacchetto `@alveare/motore`, installato da un archivio locale in `vendor/`. I file principali in `game/` sono adattatori; non contengono copie dell’algoritmo.
 
 ## Versione in uso
